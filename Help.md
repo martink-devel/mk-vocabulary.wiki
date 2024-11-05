@@ -1,3 +1,3 @@
-* [[Main window]]
-* [[Vocabulary manager]]
-* [[Settings]]
+* [[Help: Main window]]
+* [[Help: Vocabulary manager]]
+* [[Help: Settings]]
