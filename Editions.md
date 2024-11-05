@@ -1,5 +1,3 @@
-# Editions
-
 | Feature | FREE | TRY | FULL |
 | ------- | ---- | --- | ---- |
 | **Application options**
